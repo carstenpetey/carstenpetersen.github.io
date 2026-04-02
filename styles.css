@@ -55,7 +55,7 @@ a:hover {
     margin: 0 auto;
 }
 
-.bio {
+.text {
     width: 50%;
     margin: 0 auto;
     padding-top: 10rem;
@@ -65,4 +65,14 @@ img {
     width: 100%;
     display: block;
     margin-bottom: 2rem;
+}
+
+.carsten {
+    width: 50%;
+    align-items: left;
+}
+
+.h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0;
 }
