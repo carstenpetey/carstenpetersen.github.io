@@ -1,1 +1,1 @@
-Check out my portfoilio: https://carstenpetersen.github.io
+Check out my portfoilio: https://carstenpetey.github.io
