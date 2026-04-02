@@ -1,0 +1,50 @@
+@font-face {
+    font-family: 'Futura PT';
+    src: url('fonts/Futura PT Book.ttf') format('truetype');
+}
+
+/* reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    display: flex;
+    font-family: 'Futura PT', sans-serif;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 160px;
+    height: 100vh;
+    padding: 2rem;
+    font-size: 1.2rem;
+    color: black;
+}
+
+main {
+    margin-left: 160px;
+    padding: 2rem;
+    width: 100%;
+}
+
+ul {
+    list-style: none;
+    margin-bottom: 0.5rem;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+/* adds underline only on hover */
+a:hover {
+    text-decoration: underline;
+}
+ p {
+    margin-bottom: 1rem;
+ }
