@@ -45,6 +45,24 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
  p {
     margin-bottom: 1rem;
- }
+}
+
+.content {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.bio {
+    width: 50%;
+    margin: 0 auto;
+    padding-top: 10rem;
+}
+
+img {
+    width: 100%;
+    display: block;
+    margin-bottom: 2rem;
+}
